@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T21:27:18.955998+00:00",
+  "generatedAt": "2026-12-23T02:18:09.408152+00:00",
   "source": "PulseScore / Winamax",
   "refreshStrategy": "weighted rotation every 2 hours; 32-slot/64-hour cycle; priority to soccer, tennis and basketball",
-  "currentSportRefreshed": "soccer",
-  "eventCount": 87,
+  "currentSportRefreshed": "rugby-league",
+  "eventCount": 86,
   "sportsRequested": [
     "soccer",
     "tennis",
@@ -58,7 +58,7 @@
   ],
   "lastUpdatedBySport": {
     "handball": "2026-12-21T15:16:21.994646+00:00",
-    "rugby-league": "2026-12-17T18:59:48.017753+00:00",
+    "rugby-league": "2026-12-23T02:18:09.408152+00:00",
     "mma": "2026-12-04T16:59:27.288686+00:00",
     "snooker": "2026-12-20T20:03:56.436890+00:00",
     "soccer": "2026-12-22T21:27:18.955998+00:00",
@@ -75,965 +75,6 @@
   },
   "errors": [],
   "events": [
-    {
-      "eventId": "75360730",
-      "away": "Itambé Minas",
-      "betradarId": "75360730",
-      "country": "Brésil",
-      "home": "Norde Volei",
-      "league": "Superliga",
-      "live": false,
-      "markets": [
-        {
-          "canonicalMarket": "OVER_UNDER",
-          "rawName": "1er set - Nombre de points",
-          "period": "FIRST_SET",
-          "line": 45.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 45,5",
-              "odds": 1.92,
-              "isActive": true,
-              "selectionId": "2379706259",
-              "line": 45.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 45,5",
-              "odds": 1.56,
-              "isActive": true,
-              "selectionId": "2379706260",
-              "line": 45.5
-            }
-          ],
-          "marketId": "310|setnr=1|total=45.5"
-        },
-        {
-          "canonicalMarket": "OVER_UNDER",
-          "rawName": "1er set - Nombre de points",
-          "period": "FIRST_SET",
-          "line": 43.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 43,5",
-              "odds": 1.37,
-              "isActive": true,
-              "selectionId": "2379706261",
-              "line": 43.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 43,5",
-              "odds": 2.25,
-              "isActive": true,
-              "selectionId": "2379706262",
-              "line": 43.5
-            }
-          ],
-          "marketId": "310|setnr=1|total=43.5"
-        },
-        {
-          "canonicalMarket": "OVER_UNDER",
-          "rawName": "1er set - Nombre de points",
-          "period": "FIRST_SET",
-          "line": 44.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 44,5",
-              "odds": 1.58,
-              "isActive": true,
-              "selectionId": "2379706263",
-              "line": 44.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 44,5",
-              "odds": 1.86,
-              "isActive": true,
-              "selectionId": "2379706264",
-              "line": 44.5
-            }
-          ],
-          "marketId": "310|setnr=1|total=44.5"
-        },
-        {
-          "canonicalMarket": "TOTAL_SETS",
-          "rawName": "Nombre de sets",
-          "period": "FULL_TIME",
-          "line": 3.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 3,5",
-              "odds": 1.72,
-              "isActive": true,
-              "selectionId": "2379706267",
-              "line": 3.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 3,5",
-              "odds": 1.74,
-              "isActive": true,
-              "selectionId": "2379706268",
-              "line": 3.5
-            }
-          ],
-          "marketId": "314|total=3.5"
-        },
-        {
-          "canonicalMarket": "TOTAL_SETS",
-          "rawName": "Nombre de sets",
-          "period": "FULL_TIME",
-          "line": 4.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 4,5",
-              "odds": 4,
-              "isActive": true,
-              "selectionId": "2379706269",
-              "line": 4.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 4,5",
-              "odds": 1.12,
-              "isActive": true,
-              "selectionId": "2379706270",
-              "line": 4.5
-            }
-          ],
-          "marketId": "314|total=4.5"
-        },
-        {
-          "canonicalMarket": "SET_WINNER",
-          "rawName": "3e set - Vainqueur",
-          "period": "THIRD_SET",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei",
-              "odds": 3.2,
-              "isActive": true,
-              "selectionId": "2379706271"
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas",
-              "odds": 1.18,
-              "isActive": true,
-              "selectionId": "2379706272"
-            }
-          ],
-          "marketId": "202|setnr=3"
-        },
-        {
-          "canonicalMarket": "SET_WINNER",
-          "rawName": "4e set - Vainqueur",
-          "period": "FOURTH_SET",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei",
-              "odds": 2.95,
-              "isActive": true,
-              "selectionId": "2379706273"
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas",
-              "odds": 1.23,
-              "isActive": true,
-              "selectionId": "2379706274"
-            }
-          ],
-          "marketId": "202|setnr=4"
-        },
-        {
-          "canonicalMarket": "SET_WINNER",
-          "rawName": "5e set - Vainqueur",
-          "period": "FIFTH_SET",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei",
-              "odds": 2.25,
-              "isActive": true,
-              "selectionId": "2379706275"
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas",
-              "odds": 1.39,
-              "isActive": true,
-              "selectionId": "2379706276"
-            }
-          ],
-          "marketId": "202|setnr=5"
-        },
-        {
-          "canonicalMarket": "OTHER",
-          "rawName": "Y aura-t-il un 5e set ?",
-          "period": "FULL_TIME",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "YES",
-              "rawName": "Oui",
-              "odds": 4,
-              "isActive": true,
-              "selectionId": "2379706277"
-            },
-            {
-              "canonicalOutcome": "NO",
-              "rawName": "Non",
-              "odds": 1.12,
-              "isActive": true,
-              "selectionId": "2379706278"
-            }
-          ],
-          "marketId": "526|"
-        },
-        {
-          "canonicalMarket": "OTHER",
-          "rawName": "Y aura-t-il un 4e set ?",
-          "period": "FULL_TIME",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "YES",
-              "rawName": "Oui",
-              "odds": 1.72,
-              "isActive": true,
-              "selectionId": "2379706283"
-            },
-            {
-              "canonicalOutcome": "NO",
-              "rawName": "Non",
-              "odds": 1.74,
-              "isActive": true,
-              "selectionId": "2379706284"
-            }
-          ],
-          "marketId": "525|"
-        },
-        {
-          "canonicalMarket": "MATCH_RESULT",
-          "rawName": "Vainqueur",
-          "period": "FULL_TIME",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei",
-              "odds": 4.3,
-              "isActive": true,
-              "selectionId": "2379706287"
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas",
-              "odds": 1.08,
-              "isActive": true,
-              "selectionId": "2379706288"
-            }
-          ],
-          "marketId": "186|"
-        },
-        {
-          "canonicalMarket": "SET_HANDICAP",
-          "rawName": "Écart de sets",
-          "period": "FULL_TIME",
-          "line": 1.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +1.5",
-              "odds": 3,
-              "isActive": true,
-              "selectionId": "2379706291",
-              "line": 1.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -1.5",
-              "odds": 1.21,
-              "isActive": true,
-              "selectionId": "2379706292",
-              "line": -1.5
-            }
-          ],
-          "marketId": "188|hcp=1.5"
-        },
-        {
-          "canonicalMarket": "SET_HANDICAP",
-          "rawName": "Écart de sets",
-          "period": "FULL_TIME",
-          "line": 2.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +2.5",
-              "odds": 1.64,
-              "isActive": true,
-              "selectionId": "2379706293",
-              "line": 2.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -2.5",
-              "odds": 1.82,
-              "isActive": true,
-              "selectionId": "2379706294",
-              "line": -2.5
-            }
-          ],
-          "marketId": "188|hcp=2.5"
-        },
-        {
-          "canonicalMarket": "SET_HANDICAP",
-          "rawName": "Écart de sets",
-          "period": "FULL_TIME",
-          "line": -2.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei -2.5",
-              "odds": 21,
-              "isActive": true,
-              "selectionId": "2379706295",
-              "line": -2.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas +2.5",
-              "odds": 1,
-              "isActive": false,
-              "selectionId": "2379706296",
-              "line": 2.5
-            }
-          ],
-          "marketId": "188|hcp=-2.5"
-        },
-        {
-          "canonicalMarket": "SET_HANDICAP",
-          "rawName": "Écart de sets",
-          "period": "FULL_TIME",
-          "line": -1.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei -1.5",
-              "odds": 9,
-              "isActive": true,
-              "selectionId": "2379706297",
-              "line": -1.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas +1.5",
-              "odds": 1.02,
-              "isActive": true,
-              "selectionId": "2379706298",
-              "line": 1.5
-            }
-          ],
-          "marketId": "188|hcp=-1.5"
-        },
-        {
-          "canonicalMarket": "SET_WINNER",
-          "rawName": "1er set - Vainqueur",
-          "period": "FIRST_SET",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei",
-              "odds": 3.1,
-              "isActive": true,
-              "selectionId": "2379706303"
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas",
-              "odds": 1.18,
-              "isActive": true,
-              "selectionId": "2379706304"
-            }
-          ],
-          "marketId": "202|setnr=1"
-        },
-        {
-          "canonicalMarket": "OTHER",
-          "rawName": "Norde Volei remporte au moins un set",
-          "period": "FULL_TIME",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "YES",
-              "rawName": "Oui",
-              "odds": 1.64,
-              "isActive": true,
-              "selectionId": "2379706310"
-            },
-            {
-              "canonicalOutcome": "NO",
-              "rawName": "Non",
-              "odds": 1.82,
-              "isActive": true,
-              "selectionId": "2379706309"
-            }
-          ],
-          "marketId": "192|"
-        },
-        {
-          "canonicalMarket": "OTHER",
-          "rawName": "Itambé Minas remporte au moins un set",
-          "period": "FULL_TIME",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "YES",
-              "rawName": "Oui",
-              "odds": 1,
-              "isActive": false,
-              "selectionId": "2379706312"
-            },
-            {
-              "canonicalOutcome": "NO",
-              "rawName": "Non",
-              "odds": 22,
-              "isActive": true,
-              "selectionId": "2379706311"
-            }
-          ],
-          "marketId": "193|"
-        },
-        {
-          "canonicalMarket": "SET_WINNER",
-          "rawName": "2e set - Vainqueur",
-          "period": "SECOND_SET",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei",
-              "odds": 3.1,
-              "isActive": true,
-              "selectionId": "2379706313"
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas",
-              "odds": 1.2,
-              "isActive": true,
-              "selectionId": "2379706314"
-            }
-          ],
-          "marketId": "202|setnr=2"
-        },
-        {
-          "canonicalMarket": "OTHER",
-          "rawName": "Nombre exact de sets",
-          "period": "FULL_TIME",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OTHER",
-              "rawName": "3",
-              "odds": 1.74,
-              "isActive": true,
-              "selectionId": "2379706315"
-            },
-            {
-              "canonicalOutcome": "OTHER",
-              "rawName": "4",
-              "odds": 2.5,
-              "isActive": true,
-              "selectionId": "2379706316"
-            },
-            {
-              "canonicalOutcome": "OTHER",
-              "rawName": "5",
-              "odds": 4,
-              "isActive": true,
-              "selectionId": "2379706317"
-            }
-          ],
-          "marketId": "196|variant=sr:exact_sets:bestof:5"
-        },
-        {
-          "canonicalMarket": "ASIAN_HANDICAP",
-          "rawName": "Écart de points (handicap)",
-          "period": "FULL_TIME",
-          "line": 10.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +10.5",
-              "odds": 2.35,
-              "isActive": true,
-              "selectionId": "2379706320",
-              "line": 10.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -10.5",
-              "odds": 1.35,
-              "isActive": true,
-              "selectionId": "2379706321",
-              "line": -10.5
-            }
-          ],
-          "marketId": "237|hcp=10.5"
-        },
-        {
-          "canonicalMarket": "ASIAN_HANDICAP",
-          "rawName": "Écart de points (handicap)",
-          "period": "FULL_TIME",
-          "line": 18.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +18.5",
-              "odds": 1.25,
-              "isActive": true,
-              "selectionId": "2379706322",
-              "line": 18.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -18.5",
-              "odds": 2.75,
-              "isActive": true,
-              "selectionId": "2379706323",
-              "line": -18.5
-            }
-          ],
-          "marketId": "237|hcp=18.5"
-        },
-        {
-          "canonicalMarket": "ASIAN_HANDICAP",
-          "rawName": "Écart de points (handicap)",
-          "period": "FULL_TIME",
-          "line": 16.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +16.5",
-              "odds": 1.42,
-              "isActive": true,
-              "selectionId": "2379706324",
-              "line": 16.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -16.5",
-              "odds": 2.1,
-              "isActive": true,
-              "selectionId": "2379706325",
-              "line": -16.5
-            }
-          ],
-          "marketId": "237|hcp=16.5"
-        },
-        {
-          "canonicalMarket": "ASIAN_HANDICAP",
-          "rawName": "Écart de points (handicap)",
-          "period": "FULL_TIME",
-          "line": 14.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +14.5",
-              "odds": 1.66,
-              "isActive": true,
-              "selectionId": "2379706326",
-              "line": 14.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -14.5",
-              "odds": 1.8,
-              "isActive": true,
-              "selectionId": "2379706327",
-              "line": -14.5
-            }
-          ],
-          "marketId": "237|hcp=14.5"
-        },
-        {
-          "canonicalMarket": "ASIAN_HANDICAP",
-          "rawName": "Écart de points (handicap)",
-          "period": "FULL_TIME",
-          "line": 12.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +12.5",
-              "odds": 1.96,
-              "isActive": true,
-              "selectionId": "2379706328",
-              "line": 12.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -12.5",
-              "odds": 1.52,
-              "isActive": true,
-              "selectionId": "2379706329",
-              "line": -12.5
-            }
-          ],
-          "marketId": "237|hcp=12.5"
-        },
-        {
-          "canonicalMarket": "SET_BETTING",
-          "rawName": "Score exact",
-          "period": "FULL_TIME",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OTHER",
-              "rawName": "3 - 0",
-              "odds": 21,
-              "isActive": true,
-              "selectionId": "2379706330"
-            },
-            {
-              "canonicalOutcome": "OTHER",
-              "rawName": "3 - 1",
-              "odds": 14.5,
-              "isActive": true,
-              "selectionId": "2379706331"
-            },
-            {
-              "canonicalOutcome": "OTHER",
-              "rawName": "3 - 2",
-              "odds": 10,
-              "isActive": true,
-              "selectionId": "2379706332"
-            },
-            {
-              "canonicalOutcome": "OTHER",
-              "rawName": "2 - 3",
-              "odds": 6,
-              "isActive": true,
-              "selectionId": "2379706335"
-            },
-            {
-              "canonicalOutcome": "OTHER",
-              "rawName": "1 - 3",
-              "odds": 2.75,
-              "isActive": true,
-              "selectionId": "2379706334"
-            },
-            {
-              "canonicalOutcome": "OTHER",
-              "rawName": "0 - 3",
-              "odds": 1.82,
-              "isActive": true,
-              "selectionId": "2379706333"
-            }
-          ],
-          "marketId": "199|variant=sr:correct_score:bestof:5"
-        },
-        {
-          "canonicalMarket": "ASIAN_HANDICAP",
-          "rawName": "1er set - Écart de points (handicap)",
-          "period": "FIRST_SET",
-          "line": 3.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +3.5",
-              "odds": 1.86,
-              "isActive": true,
-              "selectionId": "2379706342",
-              "line": 3.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -3.5",
-              "odds": 1.58,
-              "isActive": true,
-              "selectionId": "2379706343",
-              "line": -3.5
-            }
-          ],
-          "marketId": "309|setnr=1|hcp=3.5"
-        },
-        {
-          "canonicalMarket": "ASIAN_HANDICAP",
-          "rawName": "1er set - Écart de points (handicap)",
-          "period": "FIRST_SET",
-          "line": 4.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +4.5",
-              "odds": 1.64,
-              "isActive": true,
-              "selectionId": "2379706344",
-              "line": 4.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -4.5",
-              "odds": 1.82,
-              "isActive": true,
-              "selectionId": "2379706345",
-              "line": -4.5
-            }
-          ],
-          "marketId": "309|setnr=1|hcp=4.5"
-        },
-        {
-          "canonicalMarket": "ASIAN_HANDICAP",
-          "rawName": "1er set - Écart de points (handicap)",
-          "period": "FIRST_SET",
-          "line": 5.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "Norde Volei +5.5",
-              "odds": 1.43,
-              "isActive": true,
-              "selectionId": "2379706346",
-              "line": 5.5
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "Itambé Minas -5.5",
-              "odds": 2.1,
-              "isActive": true,
-              "selectionId": "2379706347",
-              "line": -5.5
-            }
-          ],
-          "marketId": "309|setnr=1|hcp=5.5"
-        },
-        {
-          "canonicalMarket": "OVER_UNDER",
-          "rawName": "Nombre de points",
-          "period": "FULL_TIME",
-          "line": 165.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 165,5",
-              "odds": 1.74,
-              "isActive": true,
-              "selectionId": "2379736926",
-              "line": 165.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 165,5",
-              "odds": 1.7,
-              "isActive": true,
-              "selectionId": "2379736927",
-              "line": 165.5
-            }
-          ],
-          "marketId": "238|total=165.5"
-        },
-        {
-          "canonicalMarket": "AWAY_OVER_UNDER",
-          "rawName": "Nombre de points de Itambé Minas",
-          "period": "FULL_TIME",
-          "line": 82.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 82,5",
-              "odds": 1.72,
-              "isActive": true,
-              "selectionId": "2379997991",
-              "line": 82.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 82,5",
-              "odds": 1.74,
-              "isActive": true,
-              "selectionId": "2379997992",
-              "line": 82.5
-            }
-          ],
-          "marketId": "20|total=82.5"
-        },
-        {
-          "canonicalMarket": "HOME_OVER_UNDER",
-          "rawName": "Nombre de points de Norde Volei",
-          "period": "FULL_TIME",
-          "line": 74.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 74,5",
-              "odds": 1.7,
-              "isActive": true,
-              "selectionId": "2379997993",
-              "line": 74.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 74,5",
-              "odds": 1.76,
-              "isActive": true,
-              "selectionId": "2379997994",
-              "line": 74.5
-            }
-          ],
-          "marketId": "19|total=74.5"
-        },
-        {
-          "canonicalMarket": "OVER_UNDER",
-          "rawName": "Nombre de points",
-          "period": "FULL_TIME",
-          "line": 157.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 157,5",
-              "odds": 1.72,
-              "isActive": true,
-              "selectionId": "2380198713",
-              "line": 157.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 157,5",
-              "odds": 1.74,
-              "isActive": true,
-              "selectionId": "2380198714",
-              "line": 157.5
-            }
-          ],
-          "marketId": "238|total=157.5"
-        },
-        {
-          "canonicalMarket": "OVER_UNDER",
-          "rawName": "Nombre de points",
-          "period": "FULL_TIME",
-          "line": 159.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 159,5",
-              "odds": 1.72,
-              "isActive": true,
-              "selectionId": "2380198715",
-              "line": 159.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 159,5",
-              "odds": 1.74,
-              "isActive": true,
-              "selectionId": "2380198716",
-              "line": 159.5
-            }
-          ],
-          "marketId": "238|total=159.5"
-        },
-        {
-          "canonicalMarket": "OVER_UNDER",
-          "rawName": "Nombre de points",
-          "period": "FULL_TIME",
-          "line": 161.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 161,5",
-              "odds": 1.72,
-              "isActive": true,
-              "selectionId": "2380198717",
-              "line": 161.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 161,5",
-              "odds": 1.72,
-              "isActive": true,
-              "selectionId": "2380198718",
-              "line": 161.5
-            }
-          ],
-          "marketId": "238|total=161.5"
-        },
-        {
-          "canonicalMarket": "OVER_UNDER",
-          "rawName": "Nombre de points",
-          "period": "FULL_TIME",
-          "line": 163.5,
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "OVER",
-              "rawName": "Plus de 163,5",
-              "odds": 1.74,
-              "isActive": true,
-              "selectionId": "2380198719",
-              "line": 163.5
-            },
-            {
-              "canonicalOutcome": "UNDER",
-              "rawName": "Moins de 163,5",
-              "odds": 1.72,
-              "isActive": true,
-              "selectionId": "2380198720",
-              "line": 163.5
-            }
-          ],
-          "marketId": "238|total=163.5"
-        }
-      ],
-      "moreInfo": {
-        "site": "/paris-sportifs/match/75360730",
-        "tournamentId": 4220,
-        "srTournamentId": "sr:tournament:1452",
-        "round": "J11"
-      },
-      "slug": "/paris-sportifs/match/75360730",
-      "sport": "volleyball",
-      "startTime": "2026-12-23T00:00:00.000Z",
-      "updatedAt": "2026-12-21T22:46:21.430Z",
-      "_source": "Winamax",
-      "_pulscore_sport": "volleyball",
-      "_last_updated": "2026-12-21T23:00:04.804614+00:00"
-    },
     {
       "eventId": "75174780",
       "away": "United",
@@ -277037,10 +276078,10 @@
       "slug": "/paris-sportifs/match/77492980",
       "sport": "rugby_league",
       "startTime": "2027-01-28T20:00:00.000Z",
-      "updatedAt": "2026-12-17T18:47:14.736Z",
+      "updatedAt": "2026-12-23T02:07:15.898Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77492984",
@@ -277494,10 +276535,10 @@
       "slug": "/paris-sportifs/match/77492984",
       "sport": "rugby_league",
       "startTime": "2027-01-29T17:30:00.000Z",
-      "updatedAt": "2026-12-17T18:51:45.744Z",
+      "updatedAt": "2026-12-23T02:13:11.896Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77492982",
@@ -277951,10 +276992,10 @@
       "slug": "/paris-sportifs/match/77492982",
       "sport": "rugby_league",
       "startTime": "2027-01-29T20:00:00.000Z",
-      "updatedAt": "2026-12-17T18:51:45.019Z",
+      "updatedAt": "2026-12-23T02:13:11.896Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77492990",
@@ -278408,10 +277449,10 @@
       "slug": "/paris-sportifs/match/77492990",
       "sport": "rugby_league",
       "startTime": "2027-01-30T15:00:00.000Z",
-      "updatedAt": "2026-12-17T18:56:15.122Z",
+      "updatedAt": "2026-12-23T02:14:41.834Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77492988",
@@ -278865,10 +277906,10 @@
       "slug": "/paris-sportifs/match/77492988",
       "sport": "rugby_league",
       "startTime": "2027-01-30T17:30:00.000Z",
-      "updatedAt": "2026-12-17T18:51:46.376Z",
+      "updatedAt": "2026-12-23T02:14:42.772Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77492986",
@@ -279322,10 +278363,10 @@
       "slug": "/paris-sportifs/match/77492986",
       "sport": "rugby_league",
       "startTime": "2027-01-30T20:00:00.000Z",
-      "updatedAt": "2026-12-17T18:51:46.376Z",
+      "updatedAt": "2026-12-23T02:07:15.898Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77215362",
@@ -280324,10 +279365,10 @@
       "slug": "/paris-sportifs/match/77492992",
       "sport": "rugby_league",
       "startTime": "2027-01-31T15:00:00.000Z",
-      "updatedAt": "2026-12-17T18:51:45.019Z",
+      "updatedAt": "2026-12-23T02:07:16.415Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "76673030",
@@ -282941,10 +281982,10 @@
       "slug": "/paris-sportifs/match/77097692",
       "sport": "rugby_league",
       "startTime": "2027-02-28T02:15:00.000Z",
-      "updatedAt": "2026-12-17T18:51:45.744Z",
+      "updatedAt": "2026-12-23T02:07:16.415Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77097694",
@@ -283398,10 +282439,10 @@
       "slug": "/paris-sportifs/match/77097694",
       "sport": "rugby_league",
       "startTime": "2027-02-28T04:30:00.000Z",
-      "updatedAt": "2026-12-17T18:51:45.019Z",
+      "updatedAt": "2026-12-23T02:13:11.896Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77097696",
@@ -283451,10 +282492,10 @@
       "slug": "/paris-sportifs/match/77097696",
       "sport": "rugby_league",
       "startTime": "2027-03-04T09:00:00.000Z",
-      "updatedAt": "2026-12-17T18:48:45.259Z",
+      "updatedAt": "2026-12-23T02:14:41.834Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77097698",
@@ -283908,10 +282949,10 @@
       "slug": "/paris-sportifs/match/77097698",
       "sport": "rugby_league",
       "startTime": "2027-03-05T07:00:00.000Z",
-      "updatedAt": "2026-12-17T18:47:14.736Z",
+      "updatedAt": "2026-12-23T02:17:41.695Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77097700",
@@ -284365,10 +283406,10 @@
       "slug": "/paris-sportifs/match/77097700",
       "sport": "rugby_league",
       "startTime": "2027-03-05T09:00:00.000Z",
-      "updatedAt": "2026-12-17T18:45:45.690Z",
+      "updatedAt": "2026-12-23T02:14:42.772Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77097702",
@@ -284822,10 +283863,10 @@
       "slug": "/paris-sportifs/match/77097702",
       "sport": "rugby_league",
       "startTime": "2027-03-06T06:30:00.000Z",
-      "updatedAt": "2026-12-17T18:51:45.019Z",
+      "updatedAt": "2026-12-23T02:13:11.896Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77097704",
@@ -285279,10 +284320,10 @@
       "slug": "/paris-sportifs/match/77097704",
       "sport": "rugby_league",
       "startTime": "2027-03-06T08:35:00.000Z",
-      "updatedAt": "2026-12-17T18:51:46.376Z",
+      "updatedAt": "2026-12-23T02:14:43.418Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77097706",
@@ -285736,10 +284777,10 @@
       "slug": "/paris-sportifs/match/77097706",
       "sport": "rugby_league",
       "startTime": "2027-03-07T05:05:00.000Z",
-      "updatedAt": "2026-12-17T18:51:45.744Z",
+      "updatedAt": "2026-12-23T02:13:11.896Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "77097708",
@@ -286193,10 +285234,10 @@
       "slug": "/paris-sportifs/match/77097708",
       "sport": "rugby_league",
       "startTime": "2027-03-07T07:15:00.000Z",
-      "updatedAt": "2026-12-17T18:53:15.080Z",
+      "updatedAt": "2026-12-23T02:14:43.418Z",
       "_source": "Winamax",
       "_pulscore_sport": "rugby-league",
-      "_last_updated": "2026-12-17T18:59:48.017753+00:00"
+      "_last_updated": "2026-12-23T02:18:09.408152+00:00"
     },
     {
       "eventId": "76631548",
