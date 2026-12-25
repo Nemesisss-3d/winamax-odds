@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T19:49:42.121546+00:00",
+  "generatedAt": "2026-12-25T23:58:27.369055+00:00",
   "source": "PulseScore / Winamax",
   "refreshStrategy": "weighted rotation every 2 hours; 32-slot/64-hour cycle; priority to soccer, tennis and basketball",
-  "currentSportRefreshed": "rugby-league",
+  "currentSportRefreshed": "badminton",
   "eventCount": 105,
   "sportsRequested": [
     "soccer",
@@ -67,7 +67,7 @@
     "baseball": "2026-12-24T22:52:39.667341+00:00",
     "ice-hockey": "2026-12-25T05:58:15.797688+00:00",
     "volleyball": "2026-12-21T23:00:04.804614+00:00",
-    "badminton": "2026-12-20T14:31:50.993133+00:00",
+    "badminton": "2026-12-25T23:58:27.369055+00:00",
     "tennis": "2026-12-24T00:20:04.968903+00:00",
     "american-football": "2026-11-12T18:18:40.334007+00:00",
     "boxing": "2026-12-23T11:27:51.333585+00:00",
