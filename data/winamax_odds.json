@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T23:58:27.369055+00:00",
+  "generatedAt": "2026-12-26T05:51:23.819038+00:00",
   "source": "PulseScore / Winamax",
   "refreshStrategy": "weighted rotation every 2 hours; 32-slot/64-hour cycle; priority to soccer, tennis and basketball",
-  "currentSportRefreshed": "badminton",
-  "eventCount": 105,
+  "currentSportRefreshed": "snooker",
+  "eventCount": 113,
   "sportsRequested": [
     "soccer",
     "tennis",
@@ -60,7 +60,7 @@
     "handball": "2026-12-21T15:16:21.994646+00:00",
     "rugby-league": "2026-12-25T19:49:42.121546+00:00",
     "mma": "2026-12-04T16:59:27.288686+00:00",
-    "snooker": "2026-12-20T20:03:56.436890+00:00",
+    "snooker": "2026-12-26T05:51:23.819038+00:00",
     "soccer": "2026-12-25T13:44:18.445386+00:00",
     "basketball": "2026-12-22T15:52:06.043278+00:00",
     "rugby-union": "2026-12-20T00:56:12.986950+00:00",
@@ -525070,6 +525070,2782 @@
       "_source": "Winamax",
       "_pulscore_sport": "boxing",
       "_last_updated": "2026-12-23T11:27:51.333585+00:00"
+    },
+    {
+      "eventId": "77565798",
+      "away": "Allister Carter",
+      "betradarId": "77565798",
+      "country": "International",
+      "home": "Wu Yize",
+      "league": "The Masters",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Wu Yize",
+              "odds": 1.24,
+              "isActive": true,
+              "selectionId": "2390500982"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "A. Carter",
+              "odds": 2.85,
+              "isActive": true,
+              "selectionId": "2390500983"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "773796277"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -3.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Wu Yize -3.5",
+              "odds": 2.7,
+              "isActive": true,
+              "selectionId": "2390500984",
+              "line": -3.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "A. Carter +3.5",
+              "odds": 1.3,
+              "isActive": true,
+              "selectionId": "2390500985",
+              "line": 3.5
+            }
+          ],
+          "marketId": "493|hcp=-3.5",
+          "moreInfo": {
+            "betId": "773796278"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -2.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Wu Yize -2.5",
+              "odds": 1.84,
+              "isActive": true,
+              "selectionId": "2390500986",
+              "line": -2.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "A. Carter +2.5",
+              "odds": 1.64,
+              "isActive": true,
+              "selectionId": "2390500987",
+              "line": 2.5
+            }
+          ],
+          "marketId": "493|hcp=-2.5",
+          "moreInfo": {
+            "betId": "773796279"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -1.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Wu Yize -1.5",
+              "odds": 1.45,
+              "isActive": true,
+              "selectionId": "2390500988",
+              "line": -1.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "A. Carter +1.5",
+              "odds": 2.2,
+              "isActive": true,
+              "selectionId": "2390500989",
+              "line": 1.5
+            }
+          ],
+          "marketId": "493|hcp=-1.5",
+          "moreInfo": {
+            "betId": "773796280"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 9.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 9,5",
+              "odds": 2,
+              "isActive": true,
+              "selectionId": "2390500990",
+              "line": 9.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 9,5",
+              "odds": 1.52,
+              "isActive": true,
+              "selectionId": "2390500991",
+              "line": 9.5
+            }
+          ],
+          "marketId": "494|total=9.5",
+          "moreInfo": {
+            "betId": "773796281"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 10.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 10,5",
+              "odds": 3.9,
+              "isActive": true,
+              "selectionId": "2390500992",
+              "line": 10.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 10,5",
+              "odds": 1.16,
+              "isActive": true,
+              "selectionId": "2390500993",
+              "line": 10.5
+            }
+          ],
+          "marketId": "494|total=10.5",
+          "moreInfo": {
+            "betId": "773796282"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 8.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 8,5",
+              "odds": 1.4,
+              "isActive": true,
+              "selectionId": "2390500994",
+              "line": 8.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 8,5",
+              "odds": 2.3,
+              "isActive": true,
+              "selectionId": "2390500995",
+              "line": 8.5
+            }
+          ],
+          "marketId": "494|total=8.5",
+          "moreInfo": {
+            "betId": "773796283"
+          }
+        },
+        {
+          "canonicalMarket": "FRAME_WINNER",
+          "rawName": "1er manche - Vainqueur",
+          "period": "FIRST_SET",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Wu Yize",
+              "odds": 1.5,
+              "isActive": true,
+              "selectionId": "2390500996"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "A. Carter",
+              "odds": 2.05,
+              "isActive": true,
+              "selectionId": "2390500997"
+            }
+          ],
+          "marketId": "499|framenr=1",
+          "moreInfo": {
+            "betId": "773796284"
+          }
+        },
+        {
+          "canonicalMarket": "SET_BETTING",
+          "rawName": "Score exact",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 0",
+              "odds": 14,
+              "isActive": true,
+              "selectionId": "2390500998"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 1",
+              "odds": 6.5,
+              "isActive": true,
+              "selectionId": "2390500999"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 2",
+              "odds": 4.9,
+              "isActive": true,
+              "selectionId": "2390501003"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 3",
+              "odds": 4.6,
+              "isActive": true,
+              "selectionId": "2390501004"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 4",
+              "odds": 5,
+              "isActive": true,
+              "selectionId": "2390501005"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 5",
+              "odds": 6,
+              "isActive": true,
+              "selectionId": "2390501006"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "5 - 6",
+              "odds": 8,
+              "isActive": true,
+              "selectionId": "2390501009"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "4 - 6",
+              "odds": 9.5,
+              "isActive": true,
+              "selectionId": "2390501008"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "3 - 6",
+              "odds": 12,
+              "isActive": true,
+              "selectionId": "2390501007"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "2 - 6",
+              "odds": 18,
+              "isActive": true,
+              "selectionId": "2390501002"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "1 - 6",
+              "odds": 34,
+              "isActive": true,
+              "selectionId": "2390501001"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "0 - 6",
+              "odds": 65,
+              "isActive": true,
+              "selectionId": "2390501000"
+            }
+          ],
+          "marketId": "199|variant=sr:correct_score:bestof:11",
+          "moreInfo": {
+            "betId": "773796285"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77565798",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77565798%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 191674,
+        "srTournamentId": "sr:tournament:905",
+        "round": "1/8"
+      },
+      "slug": "/paris-sportifs/match/77565798",
+      "sport": "snooker",
+      "startTime": "2027-01-10T13:00:00.000Z",
+      "updatedAt": "2026-12-26T05:38:18.443Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "snooker",
+      "_last_updated": "2026-12-26T05:51:23.819038+00:00"
+    },
+    {
+      "eventId": "77565896",
+      "away": "Chang Bingyu",
+      "betradarId": "77565896",
+      "country": "International",
+      "home": "John Higgins",
+      "league": "The Masters",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Higgins",
+              "odds": 2,
+              "isActive": true,
+              "selectionId": "2390501381"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Bingyu",
+              "odds": 1.5,
+              "isActive": true,
+              "selectionId": "2390501382"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "773796435"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": 0.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Higgins +0.5",
+              "odds": 2.05,
+              "isActive": true,
+              "selectionId": "2390501383",
+              "line": 0.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Bingyu -0.5",
+              "odds": 1.5,
+              "isActive": true,
+              "selectionId": "2390501384",
+              "line": -0.5
+            }
+          ],
+          "marketId": "493|hcp=0.5",
+          "moreInfo": {
+            "betId": "773796436"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": 1.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Higgins +1.5",
+              "odds": 1.62,
+              "isActive": true,
+              "selectionId": "2390501385",
+              "line": 1.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Bingyu -1.5",
+              "odds": 1.86,
+              "isActive": true,
+              "selectionId": "2390501386",
+              "line": -1.5
+            }
+          ],
+          "marketId": "493|hcp=1.5",
+          "moreInfo": {
+            "betId": "773796437"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -0.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Higgins -0.5",
+              "odds": 2.05,
+              "isActive": true,
+              "selectionId": "2390501387",
+              "line": -0.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Bingyu +0.5",
+              "odds": 1.5,
+              "isActive": true,
+              "selectionId": "2390501388",
+              "line": 0.5
+            }
+          ],
+          "marketId": "493|hcp=-0.5",
+          "moreInfo": {
+            "betId": "773796438"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 9.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 9,5",
+              "odds": 1.8,
+              "isActive": true,
+              "selectionId": "2390501389",
+              "line": 9.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 9,5",
+              "odds": 1.66,
+              "isActive": true,
+              "selectionId": "2390501390",
+              "line": 9.5
+            }
+          ],
+          "marketId": "494|total=9.5",
+          "moreInfo": {
+            "betId": "773796439"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 10.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 10,5",
+              "odds": 3.45,
+              "isActive": true,
+              "selectionId": "2390501391",
+              "line": 10.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 10,5",
+              "odds": 1.2,
+              "isActive": true,
+              "selectionId": "2390501392",
+              "line": 10.5
+            }
+          ],
+          "marketId": "494|total=10.5",
+          "moreInfo": {
+            "betId": "773796440"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 8.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 8,5",
+              "odds": 1.3,
+              "isActive": true,
+              "selectionId": "2390501393",
+              "line": 8.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 8,5",
+              "odds": 2.75,
+              "isActive": true,
+              "selectionId": "2390501394",
+              "line": 8.5
+            }
+          ],
+          "marketId": "494|total=8.5",
+          "moreInfo": {
+            "betId": "773796441"
+          }
+        },
+        {
+          "canonicalMarket": "FRAME_WINNER",
+          "rawName": "1er manche - Vainqueur",
+          "period": "FIRST_SET",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Higgins",
+              "odds": 1.84,
+              "isActive": true,
+              "selectionId": "2390501395"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Bingyu",
+              "odds": 1.64,
+              "isActive": true,
+              "selectionId": "2390501396"
+            }
+          ],
+          "marketId": "499|framenr=1",
+          "moreInfo": {
+            "betId": "773796442"
+          }
+        },
+        {
+          "canonicalMarket": "SET_BETTING",
+          "rawName": "Score exact",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 0",
+              "odds": 46,
+              "isActive": true,
+              "selectionId": "2390501397"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 1",
+              "odds": 18,
+              "isActive": true,
+              "selectionId": "2390501398"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 2",
+              "odds": 10.5,
+              "isActive": true,
+              "selectionId": "2390501402"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 3",
+              "odds": 7.75,
+              "isActive": true,
+              "selectionId": "2390501403"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 4",
+              "odds": 6.75,
+              "isActive": true,
+              "selectionId": "2390501404"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 5",
+              "odds": 6.5,
+              "isActive": true,
+              "selectionId": "2390501405"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "5 - 6",
+              "odds": 5.8,
+              "isActive": true,
+              "selectionId": "2390501408"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "4 - 6",
+              "odds": 5.4,
+              "isActive": true,
+              "selectionId": "2390501407"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "3 - 6",
+              "odds": 5.7,
+              "isActive": true,
+              "selectionId": "2390501406"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "2 - 6",
+              "odds": 6.75,
+              "isActive": true,
+              "selectionId": "2390501401"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "1 - 6",
+              "odds": 10,
+              "isActive": true,
+              "selectionId": "2390501400"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "0 - 6",
+              "odds": 25,
+              "isActive": true,
+              "selectionId": "2390501399"
+            }
+          ],
+          "marketId": "199|variant=sr:correct_score:bestof:11",
+          "moreInfo": {
+            "betId": "773796443"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77565896",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77565896%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 191674,
+        "srTournamentId": "sr:tournament:905",
+        "round": "1/8"
+      },
+      "slug": "/paris-sportifs/match/77565896",
+      "sport": "snooker",
+      "startTime": "2027-01-10T19:00:00.000Z",
+      "updatedAt": "2026-12-26T05:38:18.443Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "snooker",
+      "_last_updated": "2026-12-26T05:51:23.819038+00:00"
+    },
+    {
+      "eventId": "77565900",
+      "away": "Mark Williams",
+      "betradarId": "77565900",
+      "country": "International",
+      "home": "Judd Trump",
+      "league": "The Masters",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Trump",
+              "odds": 1.24,
+              "isActive": true,
+              "selectionId": "2390497698"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Williams",
+              "odds": 2.85,
+              "isActive": true,
+              "selectionId": "2390497699"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "773795083"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -3.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Trump -3.5",
+              "odds": 2.7,
+              "isActive": true,
+              "selectionId": "2390497700",
+              "line": -3.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Williams +3.5",
+              "odds": 1.3,
+              "isActive": true,
+              "selectionId": "2390497701",
+              "line": 3.5
+            }
+          ],
+          "marketId": "493|hcp=-3.5",
+          "moreInfo": {
+            "betId": "773795084"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -2.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Trump -2.5",
+              "odds": 1.84,
+              "isActive": true,
+              "selectionId": "2390497702",
+              "line": -2.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Williams +2.5",
+              "odds": 1.64,
+              "isActive": true,
+              "selectionId": "2390497703",
+              "line": 2.5
+            }
+          ],
+          "marketId": "493|hcp=-2.5",
+          "moreInfo": {
+            "betId": "773795085"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -1.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Trump -1.5",
+              "odds": 1.45,
+              "isActive": true,
+              "selectionId": "2390497704",
+              "line": -1.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Williams +1.5",
+              "odds": 2.2,
+              "isActive": true,
+              "selectionId": "2390497705",
+              "line": 1.5
+            }
+          ],
+          "marketId": "493|hcp=-1.5",
+          "moreInfo": {
+            "betId": "773795086"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 9.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 9,5",
+              "odds": 2,
+              "isActive": true,
+              "selectionId": "2390497706",
+              "line": 9.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 9,5",
+              "odds": 1.52,
+              "isActive": true,
+              "selectionId": "2390497707",
+              "line": 9.5
+            }
+          ],
+          "marketId": "494|total=9.5",
+          "moreInfo": {
+            "betId": "773795087"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 10.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 10,5",
+              "odds": 3.9,
+              "isActive": true,
+              "selectionId": "2390497708",
+              "line": 10.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 10,5",
+              "odds": 1.16,
+              "isActive": true,
+              "selectionId": "2390497709",
+              "line": 10.5
+            }
+          ],
+          "marketId": "494|total=10.5",
+          "moreInfo": {
+            "betId": "773795088"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 8.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 8,5",
+              "odds": 1.4,
+              "isActive": true,
+              "selectionId": "2390497710",
+              "line": 8.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 8,5",
+              "odds": 2.3,
+              "isActive": true,
+              "selectionId": "2390497711",
+              "line": 8.5
+            }
+          ],
+          "marketId": "494|total=8.5",
+          "moreInfo": {
+            "betId": "773795089"
+          }
+        },
+        {
+          "canonicalMarket": "FRAME_WINNER",
+          "rawName": "1er manche - Vainqueur",
+          "period": "FIRST_SET",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Trump",
+              "odds": 1.5,
+              "isActive": true,
+              "selectionId": "2390497712"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Williams",
+              "odds": 2.05,
+              "isActive": true,
+              "selectionId": "2390497713"
+            }
+          ],
+          "marketId": "499|framenr=1",
+          "moreInfo": {
+            "betId": "773795090"
+          }
+        },
+        {
+          "canonicalMarket": "SET_BETTING",
+          "rawName": "Score exact",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 0",
+              "odds": 14,
+              "isActive": true,
+              "selectionId": "2390497714"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 1",
+              "odds": 6.5,
+              "isActive": true,
+              "selectionId": "2390497715"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 2",
+              "odds": 4.9,
+              "isActive": true,
+              "selectionId": "2390497719"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 3",
+              "odds": 4.6,
+              "isActive": true,
+              "selectionId": "2390497720"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 4",
+              "odds": 5,
+              "isActive": true,
+              "selectionId": "2390497721"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 5",
+              "odds": 6,
+              "isActive": true,
+              "selectionId": "2390497722"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "5 - 6",
+              "odds": 8,
+              "isActive": true,
+              "selectionId": "2390497725"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "4 - 6",
+              "odds": 9.5,
+              "isActive": true,
+              "selectionId": "2390497724"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "3 - 6",
+              "odds": 12,
+              "isActive": true,
+              "selectionId": "2390497723"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "2 - 6",
+              "odds": 18,
+              "isActive": true,
+              "selectionId": "2390497718"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "1 - 6",
+              "odds": 34,
+              "isActive": true,
+              "selectionId": "2390497717"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "0 - 6",
+              "odds": 65,
+              "isActive": true,
+              "selectionId": "2390497716"
+            }
+          ],
+          "marketId": "199|variant=sr:correct_score:bestof:11",
+          "moreInfo": {
+            "betId": "773795091"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77565900",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77565900%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 191674,
+        "srTournamentId": "sr:tournament:905",
+        "round": "1/8"
+      },
+      "slug": "/paris-sportifs/match/77565900",
+      "sport": "snooker",
+      "startTime": "2027-01-11T13:00:00.000Z",
+      "updatedAt": "2026-12-26T05:38:18.443Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "snooker",
+      "_last_updated": "2026-12-26T05:51:23.819038+00:00"
+    },
+    {
+      "eventId": "77565902",
+      "away": "Xiao Guodong",
+      "betradarId": "77565902",
+      "country": "International",
+      "home": "Zhao Xintong",
+      "league": "The Masters",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Z. Xintong",
+              "odds": 1.15,
+              "isActive": true,
+              "selectionId": "2390498491"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "X. Guodong",
+              "odds": 3.5,
+              "isActive": true,
+              "selectionId": "2390498492"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "773795396"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -3.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Z. Xintong -3.5",
+              "odds": 2.25,
+              "isActive": true,
+              "selectionId": "2390498493",
+              "line": -3.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "X. Guodong +3.5",
+              "odds": 1.42,
+              "isActive": true,
+              "selectionId": "2390498494",
+              "line": 3.5
+            }
+          ],
+          "marketId": "493|hcp=-3.5",
+          "moreInfo": {
+            "betId": "773795397"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -2.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Z. Xintong -2.5",
+              "odds": 1.6,
+              "isActive": true,
+              "selectionId": "2390498495",
+              "line": -2.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "X. Guodong +2.5",
+              "odds": 1.9,
+              "isActive": true,
+              "selectionId": "2390498496",
+              "line": 2.5
+            }
+          ],
+          "marketId": "493|hcp=-2.5",
+          "moreInfo": {
+            "betId": "773795398"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -1.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Z. Xintong -1.5",
+              "odds": 1.31,
+              "isActive": true,
+              "selectionId": "2390498497",
+              "line": -1.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "X. Guodong +1.5",
+              "odds": 2.7,
+              "isActive": true,
+              "selectionId": "2390498498",
+              "line": 1.5
+            }
+          ],
+          "marketId": "493|hcp=-1.5",
+          "moreInfo": {
+            "betId": "773795399"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 9.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 9,5",
+              "odds": 2.25,
+              "isActive": true,
+              "selectionId": "2390498499",
+              "line": 9.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 9,5",
+              "odds": 1.43,
+              "isActive": true,
+              "selectionId": "2390498500",
+              "line": 9.5
+            }
+          ],
+          "marketId": "494|total=9.5",
+          "moreInfo": {
+            "betId": "773795400"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 7.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 7,5",
+              "odds": 1.17,
+              "isActive": true,
+              "selectionId": "2390498501",
+              "line": 7.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 7,5",
+              "odds": 3.75,
+              "isActive": true,
+              "selectionId": "2390498502",
+              "line": 7.5
+            }
+          ],
+          "marketId": "494|total=7.5",
+          "moreInfo": {
+            "betId": "773795401"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 8.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 8,5",
+              "odds": 1.5,
+              "isActive": true,
+              "selectionId": "2390498503",
+              "line": 8.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 8,5",
+              "odds": 2.05,
+              "isActive": true,
+              "selectionId": "2390498504",
+              "line": 8.5
+            }
+          ],
+          "marketId": "494|total=8.5",
+          "moreInfo": {
+            "betId": "773795402"
+          }
+        },
+        {
+          "canonicalMarket": "FRAME_WINNER",
+          "rawName": "1er manche - Vainqueur",
+          "period": "FIRST_SET",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "Z. Xintong",
+              "odds": 1.43,
+              "isActive": true,
+              "selectionId": "2390498505"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "X. Guodong",
+              "odds": 2.25,
+              "isActive": true,
+              "selectionId": "2390498506"
+            }
+          ],
+          "marketId": "499|framenr=1",
+          "moreInfo": {
+            "betId": "773795403"
+          }
+        },
+        {
+          "canonicalMarket": "SET_BETTING",
+          "rawName": "Score exact",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 0",
+              "odds": 10.5,
+              "isActive": true,
+              "selectionId": "2390498507"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 1",
+              "odds": 5.4,
+              "isActive": true,
+              "selectionId": "2390498508"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 2",
+              "odds": 4.4,
+              "isActive": true,
+              "selectionId": "2390498512"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 3",
+              "odds": 4.4,
+              "isActive": true,
+              "selectionId": "2390498513"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 4",
+              "odds": 5.1,
+              "isActive": true,
+              "selectionId": "2390498514"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 5",
+              "odds": 6.5,
+              "isActive": true,
+              "selectionId": "2390498515"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "5 - 6",
+              "odds": 10,
+              "isActive": true,
+              "selectionId": "2390498518"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "4 - 6",
+              "odds": 12,
+              "isActive": true,
+              "selectionId": "2390498517"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "3 - 6",
+              "odds": 16,
+              "isActive": true,
+              "selectionId": "2390498516"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "2 - 6",
+              "odds": 25,
+              "isActive": true,
+              "selectionId": "2390498511"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "1 - 6",
+              "odds": 44,
+              "isActive": true,
+              "selectionId": "2390498510"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "0 - 6",
+              "odds": 90,
+              "isActive": true,
+              "selectionId": "2390498509"
+            }
+          ],
+          "marketId": "199|variant=sr:correct_score:bestof:11",
+          "moreInfo": {
+            "betId": "773795404"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77565902",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77565902%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 191674,
+        "srTournamentId": "sr:tournament:905",
+        "round": "1/8"
+      },
+      "slug": "/paris-sportifs/match/77565902",
+      "sport": "snooker",
+      "startTime": "2027-01-11T19:00:00.000Z",
+      "updatedAt": "2026-12-26T05:41:10.881Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "snooker",
+      "_last_updated": "2026-12-26T05:51:23.819038+00:00"
+    },
+    {
+      "eventId": "77565906",
+      "away": "Barry Hawkins",
+      "betradarId": "77565906",
+      "country": "International",
+      "home": "Mark Selby",
+      "league": "The Masters",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "M. Selby",
+              "odds": 1.36,
+              "isActive": true,
+              "selectionId": "2390498821"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "B. Hawkins",
+              "odds": 2.35,
+              "isActive": true,
+              "selectionId": "2390498822"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "773795517"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": 0.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "M. Selby +0.5",
+              "odds": 1.36,
+              "isActive": true,
+              "selectionId": "2390498823",
+              "line": 0.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "B. Hawkins -0.5",
+              "odds": 2.45,
+              "isActive": true,
+              "selectionId": "2390498824",
+              "line": -0.5
+            }
+          ],
+          "marketId": "493|hcp=0.5",
+          "moreInfo": {
+            "betId": "773795518"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -2.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "M. Selby -2.5",
+              "odds": 2.15,
+              "isActive": true,
+              "selectionId": "2390498825",
+              "line": -2.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "B. Hawkins +2.5",
+              "odds": 1.46,
+              "isActive": true,
+              "selectionId": "2390498826",
+              "line": 2.5
+            }
+          ],
+          "marketId": "493|hcp=-2.5",
+          "moreInfo": {
+            "betId": "773795519"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -1.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "M. Selby -1.5",
+              "odds": 1.64,
+              "isActive": true,
+              "selectionId": "2390498827",
+              "line": -1.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "B. Hawkins +1.5",
+              "odds": 1.84,
+              "isActive": true,
+              "selectionId": "2390498828",
+              "line": 1.5
+            }
+          ],
+          "marketId": "493|hcp=-1.5",
+          "moreInfo": {
+            "betId": "773795520"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 9.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 9,5",
+              "odds": 1.88,
+              "isActive": true,
+              "selectionId": "2390498829",
+              "line": 9.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 9,5",
+              "odds": 1.62,
+              "isActive": true,
+              "selectionId": "2390498830",
+              "line": 9.5
+            }
+          ],
+          "marketId": "494|total=9.5",
+          "moreInfo": {
+            "betId": "773795521"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 10.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 10,5",
+              "odds": 3.6,
+              "isActive": true,
+              "selectionId": "2390498831",
+              "line": 10.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 10,5",
+              "odds": 1.19,
+              "isActive": true,
+              "selectionId": "2390498832",
+              "line": 10.5
+            }
+          ],
+          "marketId": "494|total=10.5",
+          "moreInfo": {
+            "betId": "773795522"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 8.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 8,5",
+              "odds": 1.33,
+              "isActive": true,
+              "selectionId": "2390498833",
+              "line": 8.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 8,5",
+              "odds": 2.55,
+              "isActive": true,
+              "selectionId": "2390498834",
+              "line": 8.5
+            }
+          ],
+          "marketId": "494|total=8.5",
+          "moreInfo": {
+            "betId": "773795523"
+          }
+        },
+        {
+          "canonicalMarket": "FRAME_WINNER",
+          "rawName": "1er manche - Vainqueur",
+          "period": "FIRST_SET",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "M. Selby",
+              "odds": 1.56,
+              "isActive": true,
+              "selectionId": "2390498835"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "B. Hawkins",
+              "odds": 1.96,
+              "isActive": true,
+              "selectionId": "2390498836"
+            }
+          ],
+          "marketId": "499|framenr=1",
+          "moreInfo": {
+            "betId": "773795524"
+          }
+        },
+        {
+          "canonicalMarket": "SET_BETTING",
+          "rawName": "Score exact",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 0",
+              "odds": 19,
+              "isActive": true,
+              "selectionId": "2390498837"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 1",
+              "odds": 8,
+              "isActive": true,
+              "selectionId": "2390498838"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 2",
+              "odds": 5.8,
+              "isActive": true,
+              "selectionId": "2390498842"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 3",
+              "odds": 5.1,
+              "isActive": true,
+              "selectionId": "2390498843"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 4",
+              "odds": 5.2,
+              "isActive": true,
+              "selectionId": "2390498844"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 5",
+              "odds": 5.8,
+              "isActive": true,
+              "selectionId": "2390498845"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "5 - 6",
+              "odds": 7.25,
+              "isActive": true,
+              "selectionId": "2390498848"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "4 - 6",
+              "odds": 7.75,
+              "isActive": true,
+              "selectionId": "2390498847"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "3 - 6",
+              "odds": 9.5,
+              "isActive": true,
+              "selectionId": "2390498846"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "2 - 6",
+              "odds": 13.5,
+              "isActive": true,
+              "selectionId": "2390498841"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "1 - 6",
+              "odds": 24,
+              "isActive": true,
+              "selectionId": "2390498840"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "0 - 6",
+              "odds": 55,
+              "isActive": true,
+              "selectionId": "2390498839"
+            }
+          ],
+          "marketId": "199|variant=sr:correct_score:bestof:11",
+          "moreInfo": {
+            "betId": "773795525"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77565906",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77565906%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 191674,
+        "srTournamentId": "sr:tournament:905",
+        "round": "1/8"
+      },
+      "slug": "/paris-sportifs/match/77565906",
+      "sport": "snooker",
+      "startTime": "2027-01-12T13:00:00.000Z",
+      "updatedAt": "2026-12-26T05:41:10.881Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "snooker",
+      "_last_updated": "2026-12-26T05:51:23.819038+00:00"
+    },
+    {
+      "eventId": "77565908",
+      "away": "Chris Wakelin",
+      "betradarId": "77565908",
+      "country": "International",
+      "home": "Neil Robertson",
+      "league": "The Masters",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "N. Robertson",
+              "odds": 1.44,
+              "isActive": true,
+              "selectionId": "2390499273"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Wakelin",
+              "odds": 2.15,
+              "isActive": true,
+              "selectionId": "2390499274"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "773795668"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": 0.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "N. Robertson +0.5",
+              "odds": 1.44,
+              "isActive": true,
+              "selectionId": "2390499302",
+              "line": 0.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Wakelin -0.5",
+              "odds": 2.2,
+              "isActive": true,
+              "selectionId": "2390499303",
+              "line": -0.5
+            }
+          ],
+          "marketId": "493|hcp=0.5",
+          "moreInfo": {
+            "betId": "773795679"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -1.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "N. Robertson -1.5",
+              "odds": 1.76,
+              "isActive": true,
+              "selectionId": "2390499304",
+              "line": -1.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Wakelin +1.5",
+              "odds": 1.7,
+              "isActive": true,
+              "selectionId": "2390499305",
+              "line": 1.5
+            }
+          ],
+          "marketId": "493|hcp=-1.5",
+          "moreInfo": {
+            "betId": "773795680"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -0.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "N. Robertson -0.5",
+              "odds": 1.44,
+              "isActive": true,
+              "selectionId": "2390499306",
+              "line": -0.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Wakelin +0.5",
+              "odds": 2.2,
+              "isActive": true,
+              "selectionId": "2390499307",
+              "line": 0.5
+            }
+          ],
+          "marketId": "493|hcp=-0.5",
+          "moreInfo": {
+            "betId": "773795681"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 9.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 9,5",
+              "odds": 1.82,
+              "isActive": true,
+              "selectionId": "2390499308",
+              "line": 9.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 9,5",
+              "odds": 1.64,
+              "isActive": true,
+              "selectionId": "2390499309",
+              "line": 9.5
+            }
+          ],
+          "marketId": "494|total=9.5",
+          "moreInfo": {
+            "betId": "773795682"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 10.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 10,5",
+              "odds": 3.5,
+              "isActive": true,
+              "selectionId": "2390499310",
+              "line": 10.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 10,5",
+              "odds": 1.2,
+              "isActive": true,
+              "selectionId": "2390499311",
+              "line": 10.5
+            }
+          ],
+          "marketId": "494|total=10.5",
+          "moreInfo": {
+            "betId": "773795683"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 8.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 8,5",
+              "odds": 1.31,
+              "isActive": true,
+              "selectionId": "2390499312",
+              "line": 8.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 8,5",
+              "odds": 2.65,
+              "isActive": true,
+              "selectionId": "2390499313",
+              "line": 8.5
+            }
+          ],
+          "marketId": "494|total=8.5",
+          "moreInfo": {
+            "betId": "773795684"
+          }
+        },
+        {
+          "canonicalMarket": "FRAME_WINNER",
+          "rawName": "1er manche - Vainqueur",
+          "period": "FIRST_SET",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "N. Robertson",
+              "odds": 1.6,
+              "isActive": true,
+              "selectionId": "2390499314"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "C. Wakelin",
+              "odds": 1.88,
+              "isActive": true,
+              "selectionId": "2390499315"
+            }
+          ],
+          "marketId": "499|framenr=1",
+          "moreInfo": {
+            "betId": "773795685"
+          }
+        },
+        {
+          "canonicalMarket": "SET_BETTING",
+          "rawName": "Score exact",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 0",
+              "odds": 22,
+              "isActive": true,
+              "selectionId": "2390499316"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 1",
+              "odds": 9,
+              "isActive": true,
+              "selectionId": "2390499317"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 2",
+              "odds": 6.25,
+              "isActive": true,
+              "selectionId": "2390499321"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 3",
+              "odds": 5.4,
+              "isActive": true,
+              "selectionId": "2390499322"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 4",
+              "odds": 5.3,
+              "isActive": true,
+              "selectionId": "2390499323"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 5",
+              "odds": 5.8,
+              "isActive": true,
+              "selectionId": "2390499324"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "5 - 6",
+              "odds": 6.75,
+              "isActive": true,
+              "selectionId": "2390499327"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "4 - 6",
+              "odds": 7.25,
+              "isActive": true,
+              "selectionId": "2390499326"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "3 - 6",
+              "odds": 8.5,
+              "isActive": true,
+              "selectionId": "2390499325"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "2 - 6",
+              "odds": 11.5,
+              "isActive": true,
+              "selectionId": "2390499320"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "1 - 6",
+              "odds": 20,
+              "isActive": true,
+              "selectionId": "2390499319"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "0 - 6",
+              "odds": 50,
+              "isActive": true,
+              "selectionId": "2390499318"
+            }
+          ],
+          "marketId": "199|variant=sr:correct_score:bestof:11",
+          "moreInfo": {
+            "betId": "773795686"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77565908",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77565908%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 191674,
+        "srTournamentId": "sr:tournament:905",
+        "round": "1/8"
+      },
+      "slug": "/paris-sportifs/match/77565908",
+      "sport": "snooker",
+      "startTime": "2027-01-12T19:00:00.000Z",
+      "updatedAt": "2026-12-26T05:41:11.637Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "snooker",
+      "_last_updated": "2026-12-26T05:51:23.819038+00:00"
+    },
+    {
+      "eventId": "77565910",
+      "away": "Mark Allen",
+      "betradarId": "77565910",
+      "country": "International",
+      "home": "Shaun Murphy",
+      "league": "The Masters",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "S. Murphy",
+              "odds": 1.48,
+              "isActive": true,
+              "selectionId": "2390499752"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Allen",
+              "odds": 2.1,
+              "isActive": true,
+              "selectionId": "2390499753"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "773795856"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": 0.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "S. Murphy +0.5",
+              "odds": 1.47,
+              "isActive": true,
+              "selectionId": "2390499754",
+              "line": 0.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Allen -0.5",
+              "odds": 2.1,
+              "isActive": true,
+              "selectionId": "2390499755",
+              "line": -0.5
+            }
+          ],
+          "marketId": "493|hcp=0.5",
+          "moreInfo": {
+            "betId": "773795857"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -1.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "S. Murphy -1.5",
+              "odds": 1.82,
+              "isActive": true,
+              "selectionId": "2390499756",
+              "line": -1.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Allen +1.5",
+              "odds": 1.66,
+              "isActive": true,
+              "selectionId": "2390499757",
+              "line": 1.5
+            }
+          ],
+          "marketId": "493|hcp=-1.5",
+          "moreInfo": {
+            "betId": "773795858"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -0.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "S. Murphy -0.5",
+              "odds": 1.47,
+              "isActive": true,
+              "selectionId": "2390499758",
+              "line": -0.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Allen +0.5",
+              "odds": 2.1,
+              "isActive": true,
+              "selectionId": "2390499759",
+              "line": 0.5
+            }
+          ],
+          "marketId": "493|hcp=-0.5",
+          "moreInfo": {
+            "betId": "773795859"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 9.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 9,5",
+              "odds": 1.82,
+              "isActive": true,
+              "selectionId": "2390499760",
+              "line": 9.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 9,5",
+              "odds": 1.66,
+              "isActive": true,
+              "selectionId": "2390499761",
+              "line": 9.5
+            }
+          ],
+          "marketId": "494|total=9.5",
+          "moreInfo": {
+            "betId": "773795860"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 10.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 10,5",
+              "odds": 3.45,
+              "isActive": true,
+              "selectionId": "2390499762",
+              "line": 10.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 10,5",
+              "odds": 1.2,
+              "isActive": true,
+              "selectionId": "2390499763",
+              "line": 10.5
+            }
+          ],
+          "marketId": "494|total=10.5",
+          "moreInfo": {
+            "betId": "773795861"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 8.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 8,5",
+              "odds": 1.3,
+              "isActive": true,
+              "selectionId": "2390499764",
+              "line": 8.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 8,5",
+              "odds": 2.7,
+              "isActive": true,
+              "selectionId": "2390499765",
+              "line": 8.5
+            }
+          ],
+          "marketId": "494|total=8.5",
+          "moreInfo": {
+            "betId": "773795862"
+          }
+        },
+        {
+          "canonicalMarket": "FRAME_WINNER",
+          "rawName": "1er manche - Vainqueur",
+          "period": "FIRST_SET",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "S. Murphy",
+              "odds": 1.62,
+              "isActive": true,
+              "selectionId": "2390499766"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Allen",
+              "odds": 1.86,
+              "isActive": true,
+              "selectionId": "2390499767"
+            }
+          ],
+          "marketId": "499|framenr=1",
+          "moreInfo": {
+            "betId": "773795863"
+          }
+        },
+        {
+          "canonicalMarket": "SET_BETTING",
+          "rawName": "Score exact",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 0",
+              "odds": 24,
+              "isActive": true,
+              "selectionId": "2390499768"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 1",
+              "odds": 9.5,
+              "isActive": true,
+              "selectionId": "2390499769"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 2",
+              "odds": 6.5,
+              "isActive": true,
+              "selectionId": "2390499773"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 3",
+              "odds": 5.5,
+              "isActive": true,
+              "selectionId": "2390499774"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 4",
+              "odds": 5.4,
+              "isActive": true,
+              "selectionId": "2390499775"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 5",
+              "odds": 5.8,
+              "isActive": true,
+              "selectionId": "2390499776"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "5 - 6",
+              "odds": 6.5,
+              "isActive": true,
+              "selectionId": "2390499779"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "4 - 6",
+              "odds": 7,
+              "isActive": true,
+              "selectionId": "2390499778"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "3 - 6",
+              "odds": 8,
+              "isActive": true,
+              "selectionId": "2390499777"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "2 - 6",
+              "odds": 11,
+              "isActive": true,
+              "selectionId": "2390499772"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "1 - 6",
+              "odds": 19,
+              "isActive": true,
+              "selectionId": "2390499771"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "0 - 6",
+              "odds": 48,
+              "isActive": true,
+              "selectionId": "2390499770"
+            }
+          ],
+          "marketId": "199|variant=sr:correct_score:bestof:11",
+          "moreInfo": {
+            "betId": "773795864"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77565910",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77565910%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 191674,
+        "srTournamentId": "sr:tournament:905",
+        "round": "1/8"
+      },
+      "slug": "/paris-sportifs/match/77565910",
+      "sport": "snooker",
+      "startTime": "2027-01-13T13:00:00.000Z",
+      "updatedAt": "2026-12-26T05:41:10.881Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "snooker",
+      "_last_updated": "2026-12-26T05:51:23.819038+00:00"
+    },
+    {
+      "eventId": "77565914",
+      "away": "Ronnie O'Sullivan",
+      "betradarId": "77565914",
+      "country": "International",
+      "home": "Kyren Wilson",
+      "league": "The Masters",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "K. Wilson",
+              "odds": 1.48,
+              "isActive": true,
+              "selectionId": "2390500140"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "R. O'Sullivan",
+              "odds": 2.1,
+              "isActive": true,
+              "selectionId": "2390500141"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "773795982"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": 0.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "K. Wilson +0.5",
+              "odds": 1.47,
+              "isActive": true,
+              "selectionId": "2390500142",
+              "line": 0.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "R. O'Sullivan -0.5",
+              "odds": 2.1,
+              "isActive": true,
+              "selectionId": "2390500143",
+              "line": -0.5
+            }
+          ],
+          "marketId": "493|hcp=0.5",
+          "moreInfo": {
+            "betId": "773795983"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -1.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "K. Wilson -1.5",
+              "odds": 1.82,
+              "isActive": true,
+              "selectionId": "2390500144",
+              "line": -1.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "R. O'Sullivan +1.5",
+              "odds": 1.66,
+              "isActive": true,
+              "selectionId": "2390500145",
+              "line": 1.5
+            }
+          ],
+          "marketId": "493|hcp=-1.5",
+          "moreInfo": {
+            "betId": "773795984"
+          }
+        },
+        {
+          "canonicalMarket": "ASIAN_HANDICAP",
+          "rawName": "Écart de manches (handicap)",
+          "period": "FULL_TIME",
+          "line": -0.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "K. Wilson -0.5",
+              "odds": 1.47,
+              "isActive": true,
+              "selectionId": "2390500146",
+              "line": -0.5
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "R. O'Sullivan +0.5",
+              "odds": 2.1,
+              "isActive": true,
+              "selectionId": "2390500147",
+              "line": 0.5
+            }
+          ],
+          "marketId": "493|hcp=-0.5",
+          "moreInfo": {
+            "betId": "773795985"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 9.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 9,5",
+              "odds": 1.82,
+              "isActive": true,
+              "selectionId": "2390500148",
+              "line": 9.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 9,5",
+              "odds": 1.66,
+              "isActive": true,
+              "selectionId": "2390500149",
+              "line": 9.5
+            }
+          ],
+          "marketId": "494|total=9.5",
+          "moreInfo": {
+            "betId": "773795986"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 10.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 10,5",
+              "odds": 3.45,
+              "isActive": true,
+              "selectionId": "2390500150",
+              "line": 10.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 10,5",
+              "odds": 1.2,
+              "isActive": true,
+              "selectionId": "2390500151",
+              "line": 10.5
+            }
+          ],
+          "marketId": "494|total=10.5",
+          "moreInfo": {
+            "betId": "773795987"
+          }
+        },
+        {
+          "canonicalMarket": "TOTAL_FRAMES",
+          "rawName": "Nombre de manches",
+          "period": "FULL_TIME",
+          "line": 8.5,
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OVER",
+              "rawName": "Plus de 8,5",
+              "odds": 1.3,
+              "isActive": true,
+              "selectionId": "2390500152",
+              "line": 8.5
+            },
+            {
+              "canonicalOutcome": "UNDER",
+              "rawName": "Moins de 8,5",
+              "odds": 2.7,
+              "isActive": true,
+              "selectionId": "2390500153",
+              "line": 8.5
+            }
+          ],
+          "marketId": "494|total=8.5",
+          "moreInfo": {
+            "betId": "773795988"
+          }
+        },
+        {
+          "canonicalMarket": "FRAME_WINNER",
+          "rawName": "1er manche - Vainqueur",
+          "period": "FIRST_SET",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "K. Wilson",
+              "odds": 1.62,
+              "isActive": true,
+              "selectionId": "2390500154"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "R. O'Sullivan",
+              "odds": 1.86,
+              "isActive": true,
+              "selectionId": "2390500155"
+            }
+          ],
+          "marketId": "499|framenr=1",
+          "moreInfo": {
+            "betId": "773795989"
+          }
+        },
+        {
+          "canonicalMarket": "SET_BETTING",
+          "rawName": "Score exact",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 0",
+              "odds": 24,
+              "isActive": true,
+              "selectionId": "2390500156"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 1",
+              "odds": 9.5,
+              "isActive": true,
+              "selectionId": "2390500157"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 2",
+              "odds": 6.5,
+              "isActive": true,
+              "selectionId": "2390500161"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 3",
+              "odds": 5.5,
+              "isActive": true,
+              "selectionId": "2390500162"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 4",
+              "odds": 5.4,
+              "isActive": true,
+              "selectionId": "2390500163"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "6 - 5",
+              "odds": 5.8,
+              "isActive": true,
+              "selectionId": "2390500164"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "5 - 6",
+              "odds": 6.5,
+              "isActive": true,
+              "selectionId": "2390500167"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "4 - 6",
+              "odds": 7,
+              "isActive": true,
+              "selectionId": "2390500166"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "3 - 6",
+              "odds": 8,
+              "isActive": true,
+              "selectionId": "2390500165"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "2 - 6",
+              "odds": 11,
+              "isActive": true,
+              "selectionId": "2390500160"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "1 - 6",
+              "odds": 19,
+              "isActive": true,
+              "selectionId": "2390500159"
+            },
+            {
+              "canonicalOutcome": "OTHER",
+              "rawName": "0 - 6",
+              "odds": 48,
+              "isActive": true,
+              "selectionId": "2390500158"
+            }
+          ],
+          "marketId": "199|variant=sr:correct_score:bestof:11",
+          "moreInfo": {
+            "betId": "773795990"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77565914",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77565914%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 191674,
+        "srTournamentId": "sr:tournament:905",
+        "round": "1/8"
+      },
+      "slug": "/paris-sportifs/match/77565914",
+      "sport": "snooker",
+      "startTime": "2027-01-13T19:00:00.000Z",
+      "updatedAt": "2026-12-26T05:41:11.637Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "snooker",
+      "_last_updated": "2026-12-26T05:51:23.819038+00:00"
     },
     {
       "eventId": "76974294",
