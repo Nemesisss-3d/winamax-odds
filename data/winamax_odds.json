@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T01:01:29.961748+00:00",
+  "generatedAt": "2026-12-31T09:24:18.757928+00:00",
   "source": "PulseScore / Winamax",
   "refreshStrategy": "weighted rotation every 2 hours; 32-slot/64-hour cycle; priority to soccer, tennis and basketball",
-  "currentSportRefreshed": "volleyball",
-  "eventCount": 99,
+  "currentSportRefreshed": "mma",
+  "eventCount": 104,
   "sportsRequested": [
     "soccer",
     "tennis",
@@ -59,7 +59,7 @@
   "lastUpdatedBySport": {
     "handball": "2026-12-30T11:51:58.689410+00:00",
     "rugby-league": "2026-12-25T19:49:42.121546+00:00",
-    "mma": "2026-12-04T16:59:27.288686+00:00",
+    "mma": "2026-12-31T09:24:18.757928+00:00",
     "snooker": "2026-12-26T05:51:23.819038+00:00",
     "soccer": "2026-12-25T13:44:18.445386+00:00",
     "basketball": "2026-12-30T02:41:00.852259+00:00",
@@ -173557,33 +173557,37 @@
             {
               "canonicalOutcome": "HOME",
               "rawName": "Y. Rodriguez",
-              "odds": 1.58,
+              "odds": 2.2,
               "isActive": true,
               "selectionId": "2340045030"
             },
             {
               "canonicalOutcome": "AWAY",
               "rawName": "S. Garcia",
-              "odds": 2.05,
+              "odds": 1.6,
               "isActive": true,
               "selectionId": "2340045031"
             }
           ],
-          "marketId": "186|"
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "756255840"
+          }
         }
       ],
       "moreInfo": {
         "site": "/paris-sportifs/match/76974294",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-76974294%26b%3D{betId}%26o%3D{selectionId}",
         "tournamentId": 201614,
         "srTournamentId": "sr:tournament:54176"
       },
       "slug": "/paris-sportifs/match/76974294",
       "sport": "mma",
       "startTime": "2027-01-17T05:00:00.000Z",
-      "updatedAt": "2026-12-04T16:46:15.362Z",
+      "updatedAt": "2026-12-31T09:23:57.478Z",
       "_source": "Winamax",
       "_pulscore_sport": "mma",
-      "_last_updated": "2026-12-04T16:59:27.288686+00:00"
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
     },
     {
       "eventId": "75882118",
@@ -173666,21 +173670,25 @@
               "selectionId": "2336358594"
             }
           ],
-          "marketId": "186|"
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "755078866"
+          }
         }
       ],
       "moreInfo": {
         "site": "/paris-sportifs/match/77320456",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77320456%26b%3D{betId}%26o%3D{selectionId}",
         "tournamentId": 201612,
         "srTournamentId": "sr:tournament:54174"
       },
       "slug": "/paris-sportifs/match/77320456",
       "sport": "mma",
-      "startTime": "2027-01-24T04:00:00.000Z",
-      "updatedAt": "2026-12-04T16:46:17.611Z",
+      "startTime": "2027-01-24T05:00:00.000Z",
+      "updatedAt": "2026-12-31T09:23:57.478Z",
       "_source": "Winamax",
       "_pulscore_sport": "mma",
-      "_last_updated": "2026-12-04T16:59:27.288686+00:00"
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
     },
     {
       "eventId": "77492980",
@@ -177140,6 +177148,106 @@
       "_last_updated": "2026-12-28T18:59:38.595816+00:00"
     },
     {
+      "eventId": "76067096",
+      "away": "Michael Morales",
+      "betradarId": "76067096",
+      "country": "UFC",
+      "home": "Carlos Prates",
+      "league": "UFC 336: Van vs. Kape",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "C. Prates",
+              "odds": 1.54,
+              "isActive": true,
+              "selectionId": "2257796832"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Morales",
+              "odds": 2.25,
+              "isActive": true,
+              "selectionId": "2257796833"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "728517794"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/76067096",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-76067096%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 200246,
+        "srTournamentId": "sr:tournament:54000"
+      },
+      "slug": "/paris-sportifs/match/76067096",
+      "sport": "mma",
+      "startTime": "2027-01-31T03:00:00.000Z",
+      "updatedAt": "2026-12-31T09:22:27.528Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "mma",
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
+    },
+    {
+      "eventId": "76067094",
+      "away": "Manel Kape",
+      "betradarId": "76067094",
+      "country": "UFC",
+      "home": "Joshua Van",
+      "league": "UFC 336: Van vs. Kape",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Van",
+              "odds": 1.74,
+              "isActive": true,
+              "selectionId": "2257801158"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Kape",
+              "odds": 1.96,
+              "isActive": true,
+              "selectionId": "2257801159"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "728519121"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/76067094",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-76067094%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 200246,
+        "srTournamentId": "sr:tournament:54000"
+      },
+      "slug": "/paris-sportifs/match/76067094",
+      "sport": "mma",
+      "startTime": "2027-01-31T03:30:00.000Z",
+      "updatedAt": "2026-12-31T09:23:58.424Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "mma",
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
+    },
+    {
       "eventId": "78140192",
       "away": "Arthur Biyarslanov",
       "betradarId": "78140192",
@@ -177188,98 +177296,6 @@
       "_source": "Winamax",
       "_pulscore_sport": "boxing",
       "_last_updated": "2026-12-28T18:59:38.595816+00:00"
-    },
-    {
-      "eventId": "76067096",
-      "away": "Michael Morales",
-      "betradarId": "76067096",
-      "country": "UFC",
-      "home": "Carlos Prates",
-      "league": "UFC 336: Van vs. Kape",
-      "live": false,
-      "markets": [
-        {
-          "canonicalMarket": "MATCH_RESULT",
-          "rawName": "Vainqueur",
-          "period": "FULL_TIME",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "C. Prates",
-              "odds": 1.52,
-              "isActive": true,
-              "selectionId": "2257796832"
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "M. Morales",
-              "odds": 2.3,
-              "isActive": true,
-              "selectionId": "2257796833"
-            }
-          ],
-          "marketId": "186|"
-        }
-      ],
-      "moreInfo": {
-        "site": "/paris-sportifs/match/76067096",
-        "tournamentId": 200246,
-        "srTournamentId": "sr:tournament:54000"
-      },
-      "slug": "/paris-sportifs/match/76067096",
-      "sport": "mma",
-      "startTime": "2027-01-31T04:20:00.000Z",
-      "updatedAt": "2026-12-04T16:46:21.521Z",
-      "_source": "Winamax",
-      "_pulscore_sport": "mma",
-      "_last_updated": "2026-12-04T16:59:27.288686+00:00"
-    },
-    {
-      "eventId": "76067094",
-      "away": "Manel Kape",
-      "betradarId": "76067094",
-      "country": "UFC",
-      "home": "Joshua Van",
-      "league": "UFC 336: Van vs. Kape",
-      "live": false,
-      "markets": [
-        {
-          "canonicalMarket": "MATCH_RESULT",
-          "rawName": "Vainqueur",
-          "period": "FULL_TIME",
-          "isActive": true,
-          "selections": [
-            {
-              "canonicalOutcome": "HOME",
-              "rawName": "J. Van",
-              "odds": 1.74,
-              "isActive": true,
-              "selectionId": "2257801158"
-            },
-            {
-              "canonicalOutcome": "AWAY",
-              "rawName": "M. Kape",
-              "odds": 1.96,
-              "isActive": true,
-              "selectionId": "2257801159"
-            }
-          ],
-          "marketId": "186|"
-        }
-      ],
-      "moreInfo": {
-        "site": "/paris-sportifs/match/76067094",
-        "tournamentId": 200246,
-        "srTournamentId": "sr:tournament:54000"
-      },
-      "slug": "/paris-sportifs/match/76067094",
-      "sport": "mma",
-      "startTime": "2027-01-31T04:40:00.000Z",
-      "updatedAt": "2026-12-04T16:46:16.891Z",
-      "_source": "Winamax",
-      "_pulscore_sport": "mma",
-      "_last_updated": "2026-12-04T16:59:27.288686+00:00"
     },
     {
       "eventId": "77492992",
@@ -179982,33 +179998,37 @@
             {
               "canonicalOutcome": "HOME",
               "rawName": "B. Guskov",
-              "odds": 2,
+              "odds": 2.05,
               "isActive": true,
               "selectionId": "2321953603"
             },
             {
               "canonicalOutcome": "AWAY",
               "rawName": "R. Whittaker",
-              "odds": 1.6,
+              "odds": 1.66,
               "isActive": true,
               "selectionId": "2321953604"
             }
           ],
-          "marketId": "186|"
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "750292346"
+          }
         }
       ],
       "moreInfo": {
         "site": "/paris-sportifs/match/77107672",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77107672%26b%3D{betId}%26o%3D{selectionId}",
         "tournamentId": 200502,
         "srTournamentId": "sr:tournament:54234"
       },
       "slug": "/paris-sportifs/match/77107672",
       "sport": "mma",
       "startTime": "2027-02-07T00:20:00.000Z",
-      "updatedAt": "2026-12-04T16:46:18.386Z",
+      "updatedAt": "2026-12-31T09:23:57.478Z",
       "_source": "Winamax",
       "_pulscore_sport": "mma",
-      "_last_updated": "2026-12-04T16:59:27.288686+00:00"
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
     },
     {
       "eventId": "76192342",
@@ -180040,21 +180060,125 @@
               "selectionId": "2264437899"
             }
           ],
-          "marketId": "186|"
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "730671416"
+          }
         }
       ],
       "moreInfo": {
         "site": "/paris-sportifs/match/76192342",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-76192342%26b%3D{betId}%26o%3D{selectionId}",
         "tournamentId": 200502,
         "srTournamentId": "sr:tournament:54234"
       },
       "slug": "/paris-sportifs/match/76192342",
       "sport": "mma",
       "startTime": "2027-02-07T00:40:00.000Z",
-      "updatedAt": "2026-12-04T16:46:13.900Z",
+      "updatedAt": "2026-12-31T09:23:58.986Z",
       "_source": "Winamax",
       "_pulscore_sport": "mma",
-      "_last_updated": "2026-12-04T16:59:27.288686+00:00"
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
+    },
+    {
+      "eventId": "78040998",
+      "away": "Cong Wang",
+      "betradarId": "78040998",
+      "country": "UFC",
+      "home": "Manon Fiorot",
+      "league": "UFC Fight Night : Pyfer vs Nickal",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "M. Fiorot",
+              "odds": 1.37,
+              "isActive": true,
+              "selectionId": "2384755704"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "Cong Wang",
+              "odds": 2.85,
+              "isActive": true,
+              "selectionId": "2384755705"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "771599079"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/78040998",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-78040998%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 201610,
+        "srTournamentId": "sr:tournament:54182"
+      },
+      "slug": "/paris-sportifs/match/78040998",
+      "sport": "mma",
+      "startTime": "2027-02-14T01:00:00.000Z",
+      "updatedAt": "2026-12-31T09:23:58.986Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "mma",
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
+    },
+    {
+      "eventId": "78041012",
+      "away": "Bo Nickal",
+      "betradarId": "78041012",
+      "country": "UFC",
+      "home": "Joe Pyfer",
+      "league": "UFC Fight Night : Pyfer vs Nickal",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Pyfer",
+              "odds": 1.37,
+              "isActive": true,
+              "selectionId": "2384751659"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "B. Nickal",
+              "odds": 2.6,
+              "isActive": true,
+              "selectionId": "2384751660"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "771597580"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/78041012",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-78041012%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 201610,
+        "srTournamentId": "sr:tournament:54182"
+      },
+      "slug": "/paris-sportifs/match/78041012",
+      "sport": "mma",
+      "startTime": "2027-02-14T03:20:00.000Z",
+      "updatedAt": "2026-12-31T09:23:58.424Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "mma",
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
     },
     {
       "eventId": "78140202",
@@ -180156,6 +180280,156 @@
       "_source": "Winamax",
       "_pulscore_sport": "boxing",
       "_last_updated": "2026-12-28T18:59:38.595816+00:00"
+    },
+    {
+      "eventId": "78084074",
+      "away": "Gregory Rodrigues",
+      "betradarId": "78084074",
+      "country": "UFC",
+      "home": "Caio Borralho",
+      "league": "UFC 337 : Strickland vs. Imavov",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "C. Borralho",
+              "odds": 1.54,
+              "isActive": true,
+              "selectionId": "2384842853"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "G. Rodrigues",
+              "odds": 2.1,
+              "isActive": true,
+              "selectionId": "2384842854"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "771635138"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/78084074",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-78084074%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 203054,
+        "srTournamentId": "sr:tournament:54430"
+      },
+      "slug": "/paris-sportifs/match/78084074",
+      "sport": "mma",
+      "startTime": "2027-02-21T03:40:00.000Z",
+      "updatedAt": "2026-12-31T09:23:57.478Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "mma",
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
+    },
+    {
+      "eventId": "77838476",
+      "away": "Mike Perry",
+      "betradarId": "77838476",
+      "country": "UFC",
+      "home": "Jorge Masvidal",
+      "league": "UFC 337 : Strickland vs. Imavov",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "J. Masvidal",
+              "odds": 2.35,
+              "isActive": true,
+              "selectionId": "2381472373"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "M. Perry",
+              "odds": 1.45,
+              "isActive": true,
+              "selectionId": "2381472374"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "770472205"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77838476",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77838476%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 203054,
+        "srTournamentId": "sr:tournament:54430"
+      },
+      "slug": "/paris-sportifs/match/77838476",
+      "sport": "mma",
+      "startTime": "2027-02-21T04:00:00.000Z",
+      "updatedAt": "2026-12-31T09:23:58.424Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "mma",
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
+    },
+    {
+      "eventId": "77838478",
+      "away": "Nassourdine Imavov",
+      "betradarId": "77838478",
+      "country": "UFC",
+      "home": "Sean Strickland",
+      "league": "UFC 337 : Strickland vs. Imavov",
+      "live": false,
+      "markets": [
+        {
+          "canonicalMarket": "MATCH_RESULT",
+          "rawName": "Vainqueur",
+          "period": "FULL_TIME",
+          "isActive": true,
+          "selections": [
+            {
+              "canonicalOutcome": "HOME",
+              "rawName": "S. Strickland",
+              "odds": 1.74,
+              "isActive": true,
+              "selectionId": "2368769233"
+            },
+            {
+              "canonicalOutcome": "AWAY",
+              "rawName": "N. Imavov",
+              "odds": 1.94,
+              "isActive": true,
+              "selectionId": "2368769234"
+            }
+          ],
+          "marketId": "186|",
+          "moreInfo": {
+            "betId": "765992779"
+          }
+        }
+      ],
+      "moreInfo": {
+        "site": "/paris-sportifs/match/77838478",
+        "betslipLink": "https://www.winamax.fr/betting/deeplink.php?target=wam%3A%2F%2Fbetting%3Ftarget%3Dmatch-77838478%26b%3D{betId}%26o%3D{selectionId}",
+        "tournamentId": 203054,
+        "srTournamentId": "sr:tournament:54430"
+      },
+      "slug": "/paris-sportifs/match/77838478",
+      "sport": "mma",
+      "startTime": "2027-02-21T04:20:00.000Z",
+      "updatedAt": "2026-12-31T09:23:58.986Z",
+      "_source": "Winamax",
+      "_pulscore_sport": "mma",
+      "_last_updated": "2026-12-31T09:24:18.757928+00:00"
     },
     {
       "eventId": "76742310",
